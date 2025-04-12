@@ -1,23 +1,5 @@
 # 🔐 Sistema de Autenticação GuardaPanda
 
-![Banner](https://i.imgur.com/JQ7w3Rn.png) *(Espaço para banner personalizado)*
-
-## 🛠️ Instalação
-1. 📁 Coloque o arquivo `.jar` do mod na pasta `mods` do seu servidor
-2. 🔄 Reinicie o servidor para carregar o sistema
-
-## ⚙️ Configuração
-Edite o arquivo `config/guardapanda/systemLogin.json`:
-
-```json
-{
-  "💬 loginMessage": "§aBem-vindo! Use /login <senha>",
-  "📝 registerMessage": "§aRegistre-se com /register <senha>",
-  "✅ enableJoinMessage": true,
-  "👋 joinMessage": "§aBem-vindo, %s!",
-  "🚪 leaveMessage": "§c%s saiu do servidor"
-}
-
 <html>
 <body>
 <!--StartFragment--><h2 style="font-weight: 500; font-size: 22.86px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🎮 Comandos para Jogadores</h2>
@@ -45,3 +27,17 @@ graph TD
 
 ❓ Como desativar as mensagens de entrada/saída?
 ✅ Altere enableJoinMessage e enableLeaveMessage para false no config
+
+
+## ⚙️ Configuração
+Edite o arquivo `config/guardapanda/systemLogin.json`:
+
+```json
+{
+  "💬 loginMessage": "§aBem-vindo! Use /login <senha>",
+  "📝 registerMessage": "§aRegistre-se com /register <senha>",
+  "✅ enableJoinMessage": true,
+  "👋 joinMessage": "§aBem-vindo, %s!",
+  "🚪 leaveMessage": "§c%s saiu do servidor"
+}
+
