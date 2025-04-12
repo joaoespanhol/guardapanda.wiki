@@ -76,7 +76,7 @@ Q: Como ver todas as ações que posso banir?
 A: Use /banitems flags
 
 🔄 Fluxo de Funcionamento
-graph TD
+
     A[Jogador tenta ação] --> B{Item banido?}
     B -->|Sim| C[Verifica flag específica]
     C -->|Flag ativa| D[Bloqueia ação]
