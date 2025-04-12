@@ -28,18 +28,6 @@
 | `/system recent`      | Lista dos últimos 10 logins     | Monitoramento geral               |
 | `/system reload`      | `✅ Configurações recarregadas` | Aplicar mudanças sem reiniciar    |
 
-## 🔄 Fluxo de Autenticação
-
-```mermaid
-graph TD
-    A[Jogador Entra] --> B{Registrado?}
-    B -->|Não| C[Exige /register]
-    B -->|Sim| D[Exige /login]
-    C --> E[Valida Credenciais]
-    D --> E
-    E -->|Sucesso| F[Acesso Completo]
-    E -->|Falha| G[Restrições Aplicadas]
-
 ⚙️ Configuração
 Edite config/guardapanda/system.yml:
 security:
@@ -54,3 +42,16 @@ messages:
 ❓ FAQ
 Q: Como resetar uma conta?
 A: Use /unregister <jogador> seguido de novo registro
+
+## 🔄 Fluxo de Autenticação
+
+```mermaid
+graph TD
+    A[Jogador Entra] --> B{Registrado?}
+    B -->|Não| C[Exige /register]
+    B -->|Sim| D[Exige /login]
+    C --> E[Valida Credenciais]
+    D --> E
+    E -->|Sucesso| F[Acesso Completo]
+    E -->|Falha| G[Restrições Aplicadas]
+
