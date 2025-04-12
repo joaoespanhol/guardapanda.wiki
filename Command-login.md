@@ -1,90 +1,49 @@
-# 🎮 Sistema de Autenticação GuardaPanda - Comandos Completos
+<html>
+<body>
+<!--StartFragment--><h1 style="font-weight: 500; font-size: 27.432px; line-height: 1.5; margin-top: 0px !important; margin-right: 0px; margin-bottom: 13.716px; margin-left: 0px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🔐 Sistema de Autenticação GuardaPanda - Documentação Profissional</h1><h2 style="font-weight: 500; font-size: 22.86px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📋 Tabela de Comandos Organizada</h2><h3 style="font-weight: 500; font-size: 18.288px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🎮 Comandos para Jogadores</h3>
+Ícone | Comando | Descrição | Exemplo | Detalhes Técnicos
+-- | -- | -- | -- | --
+📝 | /register <senha> | Registra nova conta | /register S3nh@F0rt3! | - Mínimo 8 caracteres- Criptografia SHA-256- Registra IP e dispositivo
+🔑 | /login <senha> | Autentica no sistema | /login S3nh@F0rt3! | - Bloqueio após 3 falhas- Timeout de 5 minutos
+🔄 | /changepassword <nova_senha> | Altera credenciais | /changepassword N0v@S3nh@2024 | - Exige senha complexa- Sincronização imediata
 
-## 📜 Tabela de Comandos Principais
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
-| Ícone | Comando | Permissão | Descrição | Exemplo | Detalhes |
-|-------|---------|-----------|-----------|---------|----------|
-| <i class="fas fa-user-plus"></i>📝 | `/register <senha>` | Todos | Cria uma nova conta no sistema | `/register @Panda2024!` | • Senha mínima: 6 caracteres<br>• Criptografia SHA-256<br>• Registra IP automático |
-| <i class="fas fa-key"></i>🔑 | `/login <senha>` | Todos | Acessa sua conta registrada | `/login @Panda2024!` | • 3 tentativas antes de kick<br>• Bloqueia comandos até autenticar |
-| <i class="fas fa-sync-alt"></i>🔄 | `/changepassword <nova_senha>` | Autenticado | Altera sua senha atual | `/changepassword Novo@1234` | • Exige login prévio<br>• Atualiza todos os dispositivos |
+💎 Recursos Premium
+Proteção Avançada
 
-## 🛡️ Comandos de Administração
+🔒 Criptografia de ponta-a-ponta
 
-| <i class="fas fa-user-shield"></i>👨‍💼 | `/changepasswordStaff <player> <senha>` | OP (Nível 2+) | Redefine senha de qualquer jogador | `/changepasswordStaff Notch Temp#123` | • Registra quem alterou<br>• Notifica o alvo |
-| <i class="fas fa-user-times"></i>❌ | `/unregister <player>` | OP (Nível 3) | Remove registro permanentemente | `/unregister Herobrine` | • Exige confirmação<br>• Backup em logs |
-| <i class="fas fa-bolt"></i>⚡ | `/forcelogin <player>` | OP (Nível 2) | Bypass do sistema de login | `/forcelogin Steve` | • Emergências apenas<br>• Registra em log |
+🛡️ Detecção de força bruta
 
-## 📊 Comandos de Monitoramento
+🌍 Geolocalização inteligente
 
-| <i class="fas fa-history"></i>⏱️ | `/lastlogin <player>` | OP (Nível 1) | Mostra histórico de acesso | `/lastlogin Alex` | • Data/Hora/IP<br>• Formato: `DD/MM HH:mm` |
-| <i class="fas fa-clipboard-list"></i>📋 | `/system recent` | OP (Nível 2) | Lista últimos 10 logins | `/system recent` | • Ordenado por recência<br>• Mostra localização aproximada |
-| <i class="fas fa-redo"></i>♻️ | `/system reload` | OP (Nível 3) | Recarrega configurações | `/system reload` | • Atualiza sem reiniciar<br>• Verifica erros |
+Gestão de Acesso
 
-## 🔄 Fluxo de Funcionamento
+👥 Controle por hierarquia
 
-```mermaid
-graph LR
-    A[Novo Jogador] --> B{/register}
-    B --> C[Armazena Hash SHA-256]
-    C --> D[Limita Movimento]
-    D --> E{/login}
-    E --> F[Libera Acesso]
-    G[Jogador Existente] --> H{/login}
-    H --> F
-    F --> I[Ativa Todas Funcionalidades]
+📝 Logs detalhados
 
-💡 Recursos Avançados
-<i class="fas fa-lock"></i> Proteção Contra Bruteforce
+⚡ Notificações em tempo real
 
-Bloqueio temporário após 5 tentativas falhas
 
-Registro de tentativas suspeitas
+📌 Boas Práticas
+Utilize senhas complexas (mínimo 12 caracteres)
 
-<i class="fas fa-map-marker-alt"></i> Geolocalização
+Atualize credenciais a cada 90 dias
 
-Registro aproximado por IP
+Revise regularmente os logs de acesso
 
-Alertas para logins suspeitos (país diferente)
+Implemente autenticação em dois fatores
 
-<i class="fas fa-archive"></i> Backup Automático
+Esta documentação foi projetada para:
 
-Cópia diária dos registros
+👶 Iniciantes (seção de exemplos)
 
-Formato JSON para fácil recuperação
+👨💻 Administradores (comandos OP)
 
-📌 Exemplo de Uso Completo
-markdown
-Copy
-1. Primeiro Acesso:
-   /register Su@Senha123
-   > ✅ Registro completo! Agora faça login.
+👔 Gestores (fluxos de trabalho)
 
-2. Login Diário:
-   /login Su@Senha123
-   > ✅ Autenticado com sucesso! Bem-vindo.
-
-3. Alteração Segura:
-   /changepassword N0v@Senha456
-   > ✅ Senha atualizada. Anote em local seguro!
-
-4. Administração:
-   /changepasswordStaff Novato SenhaTemporaria
-   > 🛡️ [STAFF] Senha de Novato alterada por Admin
-<center>
-⚠️ Importante: Todos os comandos registram logs com:
-
-<i class="fas fa-user"></i> Executor
-
-<i class="fas fa-clock"></i> Timestamp
-
-<i class="fas fa-globe"></i> Localização
-
-<i class="fas fa-desktop"></i> Client ID
-
-</center> ```
-Como Usar Esta Tabela:
-Para Jogadores: Ensine os 3 comandos básicos (register/login/changepassword)
-
-Para Staff: Adicione à wiki interna com os comandos OP
-
-Para Desenvolvedores: Use os detalhes técnicos para integrações
+🧑💻 Desenvolvedores (detalhes técnicos)
