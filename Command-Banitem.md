@@ -25,7 +25,6 @@
 | `/banitems perm <jogador> <tempo>` | Concede permissão temporária | `/banitems perm Notch 2h` |
 
 ## 🏷️ Flags Disponíveis
-```markdown
 hold, use, craft, wear, own, drop, pickup, place,
 break, attack, interact, consume, enchant, rename, glide,
 smith, mend, fill, unfill, dispense, armorstand_place,
