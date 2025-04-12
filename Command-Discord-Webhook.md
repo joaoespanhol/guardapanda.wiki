@@ -7,7 +7,7 @@
 
 ### 🔗 Configuração Básica
 Edite `config/guardapanda_webhooks.json`:
-```json
+
 {
   "webhooks": {
     "death": "URL_WEBHOOK_MORTES",
