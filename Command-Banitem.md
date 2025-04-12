@@ -61,6 +61,7 @@ Edite config/guardapanda/banitems.json:
 /banitems list
 === Itens Banidos ===
 - minecraft:diamond (Flags: pickup, drop)
+
 ❓ FAQ
 Q: Como banir um item completamente?
 A: Use a flag delete - /banitems add delete
