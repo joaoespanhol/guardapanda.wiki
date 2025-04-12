@@ -39,3 +39,18 @@ graph TD
     D --> E
     E -->|Sucesso| F[Acesso Completo]
     E -->|Falha| G[Restrições Aplicadas]
+
+⚙️ Configuração
+Edite config/guardapanda/system.yml:
+security:
+  min_password_length: 8
+  max_attempts: 3
+  block_time: 300 # segundos
+
+messages:
+  welcome: "Bem-vindo, {player}!"
+  register_success: "✅ Conta criada com sucesso"
+
+❓ FAQ
+Q: Como resetar uma conta?
+A: Use /unregister <jogador> seguido de novo registro
