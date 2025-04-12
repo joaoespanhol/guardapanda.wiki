@@ -30,15 +30,6 @@
 
 ## ⚡ Funcionalidades Avançadas
 
-### 🔄 Limpeza Automática
-```mermaid
-graph TD
-    A[Início] --> B{Intervalo atingido?}
-    B -->|Sim| C[Enviar avisos]
-    C --> D[Remover entidades]
-    D --> E[Notificar jogadores]
-    B -->|Não| F[Continuar monitorando]
-
 📌 Exemplos Práticos
 1. Limpeza manual:
 /Lagg clear
@@ -76,3 +67,12 @@ A: Use /Lagg whitelist add segurando o item
 
 Q: Como ver itens protegidos?
 A: Use /Lagg whitelist list
+
+### 🔄 Limpeza Automática
+```mermaid
+graph TD
+    A[Início] --> B{Intervalo atingido?}
+    B -->|Sim| C[Enviar avisos]
+    C --> D[Remover entidades]
+    D --> E[Notificar jogadores]
+    B -->|Não| F[Continuar monitorando]
