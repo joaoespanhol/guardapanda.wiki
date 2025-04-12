@@ -74,24 +74,3 @@ A: Adicione o item na seção "global" do config
 
 Q: Como ver todas as ações que posso banir?
 A: Use /banitems flags
-
-🔄 Fluxo de Funcionamento
-graph TD
-    A[Jogador tenta ação com item] --> B{Item está na lista de banidos?}
-    B -->|Não| C[Ação permitida]
-    B -->|Sim| D{Flag específica está ativa?}
-    D -->|Não| C
-    D -->|Sim| E[Bloqueia ação]
-    E --> F[Remove item se flag 'delete' ativa]
-    E --> G[Mostra mensagem personalizada]
-    F --> H[Limpa item do inventário/ambiente]
-    G --> I[Feedback visual para jogador]
-    
-    style A fill:#f9f,stroke:#333
-    style B fill:#bbf,stroke:#333
-    style D fill:#bbf,stroke:#333
-    style E fill:#f96,stroke:#333
-    style F fill:#f96,stroke:#333
-    style G fill:#6f9,stroke:#333
-    style H fill:#6f9,stroke:#333
-    style I fill:#6f9,stroke:#333
