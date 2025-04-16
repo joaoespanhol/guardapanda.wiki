@@ -1,17 +1,57 @@
-<html>
-<body>
-<!--StartFragment--><h1 style="font-weight: 500; font-size: 27.432px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🚀 ClearLag Command System - Documentação Completa</h1><h2 style="font-weight: 500; font-size: 22.86px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📋 Comandos Disponíveis</h2><h3 style="font-weight: 500; font-size: 18.288px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🛠️ Comandos Principais (Expandido)</h3>
-Comando | Permissão | Descrição | Exemplo
--- | -- | -- | --
-/Lagg clear | OP+ | Limpeza geral de entidades | /Lagg clear
-/Lagg killmobs | OP+ | Remove mobs não protegidos | /Lagg killmobs
-/Lagg area <raio> | OP+ | Limpa área específica | /Lagg area 50
-/Lagg reload | OP++ | Recarrega configurações | /Lagg reload
-/Lagg halt | OP++ | Congela spawns e eventos | /Lagg halt
+# 🚀 ClearLag Command System - Documentação Completa
 
-<h2 style="font-weight: 500; font-size: 22.86px; line-height: 1.5; margin: 18.288px 0px 13.716px; color: rgb(248, 250, 255); font-family: DeepSeek-CJK-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(41, 42, 45); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">⚡ Funcionalidades Avançadas</h2><!--EndFragment-->
-</body>
-</html>
+## 📋 Comandos Disponíveis
+
+### 🛠️ Comandos Principais (Expandido)
+
+| Comando               | Permissão | Descrição                     | Exemplo         |
+|-----------------------|-----------|-------------------------------|-----------------|
+| `/Lagg clear`         | OP+       | Limpeza geral de entidades    | `/Lagg clear`   |
+| `/Lagg killmobs`      | OP+       | Remove mobs não protegidos    | `/Lagg killmobs`|
+| `/Lagg area <raio>`   | OP+       | Limpa área específica         | `/Lagg area 50` |
+| `/Lagg reload`        | OP++      | Recarrega configurações       | `/Lagg reload`  |
+| `/Lagg halt`          | OP++      | Congela spawns e eventos      | `/Lagg halt`    |
+
+### 📊 Monitoramento de Performance
+
+| Comando            | Descrição                          | Saída Exemplo                  |
+|--------------------|------------------------------------|--------------------------------|
+| `/Lagg check`      | Verifica entidades no mundo        | "O mundo tem 142 entidades"    |
+| `/Lagg lista`      | Top 10 coordenadas com mais itens  | Lista detalhada de locais      |
+| `/Lagg tps`        | Verifica TPS do servidor           | "TPS atual: 19.85"             |
+| `/Lagg ping`       | Mostra seu ping                    | "Seu ping: 42 ms"              |
+| `/Lagg memory`     | Mostra uso de memória              | "Uso: 1.2GB/4GB"               |
+| `/Lagg gc`         | Força coleta de lixo               | "GC executado"                 |
+| `/Lagg performance`| Visão geral de performance         | Relatório detalhado            |
+
+### 🗂️ Controle de Chunks
+
+| Comando                                | Descrição                          |
+|----------------------------------------|------------------------------------|
+| `/Lagg chunkcontrol enable/disable`    | Ativa/desativa sistema             |
+| `/Lagg chunkcontrol list`              | Lista chunks forçados              |
+| `/Lagg chunkcontrol limit <n>`         | Define limite por jogador          |
+| `/Lagg chunkcontrol unloadall`         | Descarrega chunks inativos         |
+| `/Lagg chunkcontrol info`              | Informações detalhadas             |
+
+### ⚙️ Sistemas de Limitação
+
+| Comando                              | Descrição                          |
+|--------------------------------------|------------------------------------|
+| `/Lagg chunklimiter enable/disable`  | Limitação global de chunks         |
+| `/Lagg chunklimiter setlimit <n>`    | Define limite máximo               |
+| `/Lagg hopperlimiter enable/disable` | Controle de hoppers                |
+| `/Lagg hopperlimiter setlimit <n>`   | Limite de transferências           |
+| `/Lagg speedlimiter enable/disable`  | Limitação de velocidade            |
+| `/Lagg speedlimiter setspeed <m> <f>`| Configura velocidades              |
+
+### 🔐 Whitelist
+
+| Comando                  | Função                          |
+|--------------------------|---------------------------------|
+| `/Lagg whitelist add`    | Adiciona item à proteção        |
+| `/Lagg whitelist remove` | Remove item da proteção         |
+| `/Lagg whitelist list`   | Lista itens protegidos          |
 
 ### 🛡️ Proteções Especiais
 Filtros avançados: Controle por tipo (itens, mobs passivos/agressivos)
